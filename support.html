@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support · Cratetag</title>
+  <meta name="description" content="Help with Cratetag: signing in, buy lists, filters and the rekordbox export.">
+  <meta name="theme-color" content="#16141d">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="Cratetag home">
+        <img src="assets/icon.png" alt="">
+        <span class="wordmark">crate<b>tag</b></span>
+      </a>
+      <nav>
+        <a href="./">Home</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap prose">
+    <div class="eyebrow">Support</div>
+    <h1>How can we help?</h1>
+    <p>Answers to common questions are below. Still stuck? <a href="https://github.com/sourcefrenchy/cratetag/issues/new">Open an issue on GitHub</a> and describe what happened. Please never include passwords or access keys.</p>
+
+    <div class="callout">
+      <p><strong>Something not working?</strong> Open Cratetag ▸ Settings ▸ <strong>Connection check</strong> ▸ Run check. It tries every step the app relies on and says in plain words what works and what does not. Include its result in your message.</p>
+    </div>
+
+    <h2>Getting started</h2>
+    <details>
+      <summary>What do I need?</summary>
+      <p>A Mac with macOS 14 Sonoma or later, a Spotify account and a Beatport account. You can explore everything first with the demo library on the welcome screen.</p>
+    </details>
+    <details>
+      <summary>Is my Spotify or Beatport password safe?</summary>
+      <p>You sign in on Spotify's and Beatport's own pages, so Cratetag never sees your password. The app only receives an access key, which it keeps in your Mac's keychain. See the <a href="privacy.html">privacy policy</a>.</p>
+    </details>
+    <details>
+      <summary>Will Cratetag buy anything for me?</summary>
+      <p>No. Cratetag puts the tracks you check on a Beatport playlist. You add them to the cart and pay on beatport.com yourself.</p>
+    </details>
+    <details>
+      <summary>Why are some of my playlists locked?</summary>
+      <p>Spotify only lets apps read playlists you created or collaborate on. To bring in a playlist you follow, select all of its tracks in Spotify and add them to a playlist of your own.</p>
+    </details>
+
+    <h2>Buy lists</h2>
+    <details>
+      <summary>Where do my picks go?</summary>
+      <p>Each time you press Add, Cratetag creates a playlist in your Beatport library named after the moment, like <em>cratetag-2026-dec-04-9:32am</em>, so batches stay apart. You can change the name prefix in Settings. Tracks already on an earlier list are not added again.</p>
+    </details>
+    <details>
+      <summary>How do I take a track off the buy list?</summary>
+      <p>Hover the track and press the minus button, or right-click ▸ Remove from Buy List. If a playlist ends up empty, Cratetag deletes it from Beatport. Changed your mind? Press Undo in the message that appears.</p>
+    </details>
+    <details>
+      <summary>A track shows as “Not on Beatport”. Will it come back?</summary>
+      <p>Cratetag looks again every few days (Settings ▸ Staying up to date) and notifies you when a track appears. You can also turn on Traxsource search in Settings ▸ Other stores to look for it there.</p>
+    </details>
+    <details>
+      <summary>Why does a track say “Owned” when I bought a different version?</summary>
+      <p>If you own a compatible mix of the same song, Cratetag treats it as owned so you do not buy it twice. Hover the status to see which version you own, or right-click to change it.</p>
+    </details>
+
+    <h2>Tempo, key and prices</h2>
+    <details>
+      <summary>How do the tempo and key filters work?</summary>
+      <p>Use BPM in the filter bar to set a tempo range, and Key to pick keys on the Camelot wheel. “Compatible keys” also includes keys that mix well. While a filter is on, the counts, the total and Add only cover the matching tracks.</p>
+    </details>
+    <details>
+      <summary>Why does a price start with ≈?</summary>
+      <p>Beatport listed it in another currency, so Cratetag converted it at the European Central Bank's daily rate. Choose US dollars or euros in Settings ▸ Prices. The total is an estimate before tax; Beatport's checkout has the final amount.</p>
+    </details>
+
+    <h2>rekordbox</h2>
+    <details>
+      <summary>How do I get my playlists into rekordbox?</summary>
+      <ol>
+        <li>In Cratetag, choose Library ▸ Export to rekordbox (⌘E), pick your Beatport downloads folder and save the file.</li>
+        <li>In rekordbox: Preferences ▸ Advanced ▸ Database ▸ rekordbox xml, set Imported Library to that file.</li>
+        <li>Preferences ▸ View ▸ Layout: turn on rekordbox xml.</li>
+        <li>In the sidebar open rekordbox xml ▸ Playlists ▸ Cratetag, right-click a playlist and choose Import Playlist.</li>
+      </ol>
+    </details>
+    <details>
+      <summary>Some tracks are missing from the export.</summary>
+      <p>Only tracks with a file in the chosen folder are exported. The export window lists how many tracks you own but have not downloaded yet. Download them from your Beatport library, then export again.</p>
+    </details>
+
+    <h2>Keyboard shortcuts</h2>
+    <table>
+      <tr><th>Keys</th><th>Action</th></tr>
+      <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>Move between tracks (click a track first)</td></tr>
+      <tr><td><kbd>Space</kbd></td><td>Play or stop the preview</td></tr>
+      <tr><td><kbd>X</kbd></td><td>Check or uncheck</td></tr>
+      <tr><td><kbd>⌘</kbd> <kbd>↩</kbd></td><td>Add checked tracks to the buy list</td></tr>
+      <tr><td><kbd>⌘</kbd> <kbd>←</kbd> / <kbd>→</kbd></td><td>Back or forward 10 seconds</td></tr>
+      <tr><td><kbd>⌘</kbd> <kbd>R</kbd></td><td>Check Spotify for new likes</td></tr>
+      <tr><td><kbd>⌘</kbd> <kbd>E</kbd></td><td>Export to rekordbox</td></tr>
+    </table>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <nav>
+        <a href="./">Home</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+      <p class="legal">© 2026 Cratetag. Cratetag is an independent app and is not affiliated with Spotify, Beatport or AlphaTheta.</p>
+    </div>
+  </footer>
+</body>
+</html>
