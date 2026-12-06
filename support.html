@@ -61,7 +61,7 @@
     </details>
     <details>
       <summary>A track shows as “Not on Beatport”. Will it come back?</summary>
-      <p>Cratetag looks again every few days (Settings ▸ Staying up to date) and notifies you when a track appears. You can also turn on Traxsource search in Settings ▸ Other stores to look for it there.</p>
+      <p>Cratetag looks again every few days (Settings ▸ Staying up to date) and notifies you when a track appears. You can also press the bag button on the track to look on iTunes, Bandcamp or Traxsource. Pick the stores you use the first time.</p>
     </details>
     <details>
       <summary>Why does a track say “Owned” when I bought a different version?</summary>
@@ -96,13 +96,14 @@
     <details>
       <summary>What do “In rekordbox” and “Downloaded” mean?</summary>
       <p>“In rekordbox” means the track is already a file in your rekordbox collection; “Downloaded” means the file is in your music folder but not in rekordbox yet. Both count as owned, so you will not buy them again. A different remix does not count. Tracks rekordbox only streams (Beatport Streaming, TIDAL, Apple Music) stay buyable, with a small note.</p>
-      <p>Cratetag sees a track as soon as rekordbox has analysed it, with no export needed. Streaming tracks come from a collection file you export from rekordbox (File ▸ Export Collection in xml format); press Reload in Cratetag ▸ Settings ▸ rekordbox after exporting a new one.</p>
+      <p>Cratetag sees a track as soon as rekordbox has analysed it, with no export needed. Streaming tracks come from a collection file you export from rekordbox (File ▸ Export Collection in xml format); save a new one over the old file and Cratetag reads it by itself. The checklist under the disc button reminds you when it is more than 30 days old.</p>
     </details>
     <details>
       <summary>Can Cratetag put my Beatport downloads into rekordbox?</summary>
       <p>Almost. When you download your purchases from Beatport (choose AIFF for lossless files with tags), Beatport saves a <em>beatport_tracks_…</em> zip or folder in Downloads. Cratetag spots it, moves the tracks into your music folder in a folder named after the buy list they came from, and adds them to a “New downloads” playlist in its rekordbox XML file.</p>
       <p>Press <strong>Connect rekordbox</strong> once (in the banner or Settings ▸ rekordbox). Cratetag then points rekordbox's “rekordbox xml” library at its file and makes sure the “rekordbox xml” pane is shown. It only changes rekordbox's settings while rekordbox is closed, keeps a copy of the originals, and Disconnect puts them back.</p>
-      <p>When something is waiting, a yellow <strong>Add to rekordbox</strong> button appears at the top of the window (⇧⌘I). It files anything left in Downloads, opens rekordbox and shows the last step: in rekordbox xml, right-click Cratetag ▸ New downloads and choose Import Playlist. rekordbox does not let other apps add tracks to its collection directly, so that one click stays yours. Cratetag notices once rekordbox has analysed them, and the button goes away.</p>
+      <p>Cratetag can do it for you. In Settings ▸ DJ library, press <strong>Allow Cratetag to control rekordbox</strong> and turn Cratetag on under Accessibility. When rekordbox is closed and you have been away for a minute, Cratetag opens it, imports new downloads, updates the playlists in its Cratetag folder and closes it again. Playlists you changed in rekordbox are left alone. It needs rekordbox 7 in English, in Export mode with the 1 Player layout.</p>
+      <p>To do it right away, press the yellow <strong>Add to rekordbox</strong> button at the top of the window (⇧⌘I). Without the permission, choose Do it by hand there and Cratetag shows the steps.</p>
     </details>
     <details>
       <summary>Where should my track files live?</summary>
@@ -119,12 +120,16 @@
       <p>It is Cratetag's rekordbox checklist: whether rekordbox is connected, your DJ library folder, downloads waiting to be added, files outside your library, tracks to relocate and tracks listed twice. A badge shows how many need doing, and each one has a button that does it or shows how.</p>
     </details>
     <details>
+      <summary>Can I buy the tracks from a DJ set?</summary>
+      <p>Yes. Copy the tracklist as text, press <kbd>⌘</kbd> <kbd>N</kbd> and paste it, one track per line. Cratetag shows the tracks it read, then finds them on Beatport. A link to a tracklist page does not work; paste the text itself.</p>
+    </details>
+    <details>
       <summary>Can I get my checks and ignored tracks back?</summary>
       <p>Yes. Cratetag copies them each time it opens, and before anything clears many of them at once. Settings ▸ Backups lists the copies with what each holds; Restore brings back your checks, ignored tracks and owned marks, and can be undone. Purchases and buy lists are not affected; they come from Beatport.</p>
     </details>
     <details>
       <summary>rekordbox lists some tracks twice.</summary>
-      <p>Cratetag notices when rekordbox has analysed the same file name twice and says so in Settings ▸ rekordbox. It cannot remove them for you, because rekordbox's database is off limits to other apps. In rekordbox, choose File ▸ Display All Duplicated Files and use Merge Duplicate Files.</p>
+      <p>Cratetag lists tracks rekordbox has analysed twice, and compares their waveforms so different recordings with the same name are left out. Open the disc button at the top of the window and press See which. It cannot remove them for you, because rekordbox's database is off limits to other apps. In rekordbox, choose File ▸ Display All Duplicated Files and use Merge Duplicate Files.</p>
     </details>
     <details>
       <summary>Some tracks are missing from the export.</summary>
@@ -142,6 +147,7 @@
       <tr><td><kbd>⌘</kbd> <kbd>←</kbd> / <kbd>→</kbd></td><td>Back or forward 10 seconds</td></tr>
       <tr><td><kbd>⌘</kbd> <kbd>R</kbd></td><td>Check Spotify for new likes</td></tr>
       <tr><td><kbd>⌘</kbd> <kbd>E</kbd></td><td>Export to rekordbox</td></tr>
+      <tr><td><kbd>⌘</kbd> <kbd>N</kbd></td><td>Paste a tracklist</td></tr>
     </table>
   </main>
 

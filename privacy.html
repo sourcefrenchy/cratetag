@@ -44,20 +44,21 @@
     <table>
       <tr><th>What</th><th>Where</th><th>Why</th></tr>
       <tr><td>Spotify and Beatport access keys</td><td>Your Mac's keychain</td><td>To stay signed in without asking for your password again.</td></tr>
-      <tr><td>A copy of your liked songs and playlists, and the Beatport matches</td><td>~/Library/Application Support/Cratetag</td><td>So the app opens instantly and only looks up what is new.</td></tr>
+      <tr><td>A copy of your liked songs and playlists, the tracklists you paste, and the Beatport matches</td><td>~/Library/Application Support/Cratetag</td><td>So the app opens instantly and only looks up what is new.</td></tr>
       <tr><td>Your settings and check marks</td><td>Your Mac's app preferences</td><td>To remember your choices.</td></tr>
       <tr><td>The rekordbox file you export</td><td>Wherever you choose to save it</td><td>So rekordbox can read it.</td></tr>
     </table>
-    <p>To show which tracks you already have, Cratetag reads the names and tags of the audio files in your music folder, rekordbox's settings file (to find that folder), the track analysis files rekordbox keeps (only the file names in them) and any collection file you export from rekordbox. It never opens rekordbox's own database. If you leave automatic filing on, it also looks in your Downloads folder for Beatport downloads (named beatport_tracks_…) and moves those tracks into your music folder. Move into library only moves files you choose, inside your home folder. All of this happens on your Mac and nothing is uploaded.</p>
+    <p>To show which tracks you already have, Cratetag reads the names and tags of the audio files in your music folder, rekordbox's settings file (to find that folder), the track analysis files rekordbox keeps (the file names in them, and the waveforms of tracks that seem to be listed twice) and any collection file you export from rekordbox. It never opens rekordbox's own database. If you allow it under Accessibility, Cratetag uses rekordbox's own import and export windows for you, and nothing else on your Mac. If you leave automatic filing on, it also looks in your Downloads folder for Beatport downloads (named beatport_tracks_…) and moves those tracks into your music folder. Move into library only moves files you choose, inside your home folder. All of this happens on your Mac and nothing is uploaded.</p>
 
     <h2>Who Cratetag talks to</h2>
     <p>The app connects directly from your Mac to these services, and only to do what you ask:</p>
     <table>
       <tr><th>Service</th><th>What for</th></tr>
       <tr><td><strong>Spotify</strong></td><td>To read your profile name, liked songs and playlists. Read-only access; Cratetag cannot change anything on Spotify.</td></tr>
-      <tr><td><strong>Beatport</strong></td><td>To find tracks in the catalog, read your purchases (so owned tracks are marked), and create, fill and delete the buy-list playlists Cratetag makes in your library. Nothing is ever purchased.</td></tr>
+      <tr><td><strong>Beatport</strong></td><td>To find tracks in the catalog, including those in tracklists you paste, read your purchases (so owned tracks are marked), and create, fill and delete the buy-list playlists Cratetag makes in your library. Nothing is ever purchased.</td></tr>
       <tr><td><strong>European Central Bank</strong></td><td>To download the public daily exchange rates for converting prices. No information about you is sent.</td></tr>
-      <tr><td><strong>Traxsource</strong> (only if you turn it on)</td><td>Pressing the TXS button opens a Traxsource search for that track's artist and title in your web browser.</td></tr>
+      <tr><td><strong>Apple's iTunes Store</strong> (only if you turn it on)</td><td>Opening Other stores for a track sends its artist and title, and your Mac's region, to Apple's public search to show the price.</td></tr>
+      <tr><td><strong>Bandcamp and Traxsource</strong> (only if you turn them on)</td><td>Pressing Search opens a search for that track's artist and title in your web browser.</td></tr>
     </table>
     <p>Sign-ins happen on Spotify's and Beatport's own pages. Cratetag never sees your passwords. What you do on those services is covered by their own privacy policies.</p>
 
